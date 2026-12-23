@@ -1,0 +1,8 @@
+flask>=3.0,<4
+openpyxl>=3.1,<4
+pypdf>=5,<7
+requests>=2.32,<3
+waitress>=3.0,<4
+pytest>=8,<9
+# Opcional: solo para leer imágenes nuevas con IA
+anthropic>=1.0

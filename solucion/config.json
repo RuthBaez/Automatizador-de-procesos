@@ -1,0 +1,25 @@
+{
+  "dominio_interno": "edusur-demo.com.py",
+  "ruc_empresa": "80099000-5",
+  "plazo_dias": 30,
+  "horas_recordatorio": 24,
+  "horas_escalamiento": 48,
+  "umbral_segunda_aprobacion": 1500000,
+  "propina_max": 0.10,
+  "confianza_minima_ia": 0.80,
+  "tamano_maximo_mb": 10,
+  "areas_representacion": ["Comercial", "Gerencia General"],
+  "id_gerente_general": "E001",
+  "id_gerente_finanzas": "E002",
+  "administradores": ["E006", "E007"],
+  "auditores": ["E002"],
+  "sede_base": {"Sede Encarnación": "Encarnación"},
+  "ciudad_por_defecto": "Asunción",
+  "tipos_de_cambio": {},
+  "alertas": {
+    "administracion": "avillalba@edusur-demo.com.py",
+    "finanzas": "mgimenez@edusur-demo.com.py",
+    "ti": "lcaceres@edusur-demo.com.py",
+    "rrhh": "rrhh@edusur-demo.com.py"
+  }
+}

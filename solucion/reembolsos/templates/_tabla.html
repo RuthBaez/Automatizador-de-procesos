@@ -1,0 +1,4 @@
+<div class="x"><table><tr><th>Solicitud</th>{% if not propias %}<th>Persona</th>{% endif %}<th>Categoría</th><th>Gasto</th><th class="n">A reembolsar</th><th>Estado</th></tr>
+{% for s in filas %}<tr><td><a href="{{url_for('detalle',id_=s.id)}}">{{codigo(s.id)}}</a><div class="s">{{s.descripcion}}</div></td>{% if not propias %}<td>{{E[s.empleado_id].nombre}}</td>{% endif %}
+<td>{{s.categoria or '—'}}</td><td>{{fd(s.fecha_gasto)}}</td><td class="n">{{gs(s.monto_reembolsable) if s.estado not in ('OBSERVADA','EN_REVISION') else 'A definir'}}</td>
+<td><span class="e {{s.estado}}">{{ESTADO[s.estado]}}</span>{% if s.motivo %}<div class="s">{{s.motivo}}</div>{% endif %}</td></tr>{% else %}<tr><td colspan="6">No hay solicitudes.</td></tr>{% endfor %}</table></div>

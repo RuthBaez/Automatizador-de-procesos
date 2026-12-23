@@ -1,0 +1,10 @@
+# Entorno y temporales de Python (las reglas de la solución están en solucion/.gitignore)
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+
+# Archivos temporales de Office y del sistema
+~$*
+Thumbs.db
+desktop.ini

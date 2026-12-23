@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1868 850" width="1868" height="850" font-family="Segoe UI,Arial" font-size="13">
+<defs><marker id="f" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#44505c"/></marker></defs>
+<rect width="1868" height="850" fill="#fff"/><text x="20" y="30" font-size="19" font-weight="600" fill="#1d2733">Proceso propuesto (TO-BE)</text>
+<rect x="20" y="50" width="1828" height="150" fill="#fff" stroke="#9aa5b1"/><rect x="20" y="50" width="40" height="150" fill="#e3eaf1" stroke="#9aa5b1"/><text transform="translate(45,125.0) rotate(-90)" text-anchor="middle" font-weight="600">Colaborador</text>
+<rect x="20" y="200" width="1828" height="150" fill="#f7f9fb" stroke="#9aa5b1"/><rect x="20" y="200" width="40" height="150" fill="#e3eaf1" stroke="#9aa5b1"/><text transform="translate(45,275.0) rotate(-90)" text-anchor="middle" font-weight="600">Sistema</text>
+<rect x="20" y="350" width="1828" height="150" fill="#fff" stroke="#9aa5b1"/><rect x="20" y="350" width="40" height="150" fill="#e3eaf1" stroke="#9aa5b1"/><text transform="translate(45,425.0) rotate(-90)" text-anchor="middle" font-weight="600">Aprobador</text>
+<rect x="20" y="500" width="1828" height="150" fill="#f7f9fb" stroke="#9aa5b1"/><rect x="20" y="500" width="40" height="150" fill="#e3eaf1" stroke="#9aa5b1"/><text transform="translate(45,575.0) rotate(-90)" text-anchor="middle" font-weight="600">Administración</text>
+<rect x="20" y="650" width="1828" height="150" fill="#fff" stroke="#9aa5b1"/><rect x="20" y="650" width="40" height="150" fill="#e3eaf1" stroke="#9aa5b1"/><text transform="translate(45,725.0) rotate(-90)" text-anchor="middle" font-weight="600">ERP</text>
+<polyline points="207,125 283,125" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="347,163 347,237" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="411,275 441,275" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="569,275 638,275" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="663,250 663,163" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="669.0" y="242.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">Dato</text>
+<polyline points="599,125 505,125 505,237" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="663,300 663,537" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="669.0" y="316.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">Duda</text>
+<polyline points="599,575 505,575 505,313" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="688,275 796,275" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="693.0" y="269.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">No</text>
+<polyline points="821,250 821,143" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="827.0" y="242.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">No</text>
+<polyline points="846,275 915,275" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="851.0" y="269.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">Sí</text>
+<polyline points="979,313 979,387" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="1041,387 1137,387 1137,313" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="1046.0" y="381.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">48 h</text>
+<polyline points="1073,275 1043,275" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="1043,425 1112,425" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="1137,450 1137,557" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="1143.0" y="466.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">No</text>
+<polyline points="1162,425 1270,425" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="1167.0" y="419.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">Sí</text>
+<polyline points="1320,425 1389,425" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="1325.0" y="419.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">Sí</text>
+<polyline points="1295,450 1295,575 1547,575" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="1301.0" y="466.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">No</text>
+<polyline points="1517,425 1611,425 1611,537" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="1611,613 1611,687" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="1675,725 1769,725 1769,143" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<circle cx="189.0" cy="125.0" r="17" fill="#fff" stroke="#1e6b3a" stroke-width="1.8"/>
+<text x="189.0" y="159.0" text-anchor="middle" fill="#1d2733">Gasto realizado</text>
+<rect x="283.0" y="87.0" width="128" height="76" rx="9" fill="#eaf2fb" stroke="#1f4e79" stroke-width="1.6"/>
+<text x="347.0" y="113.0" text-anchor="middle" fill="#1d2733">Cargar el</text>
+<text x="347.0" y="129.0" text-anchor="middle" fill="#1d2733">comprobante (portal</text>
+<text x="347.0" y="145.0" text-anchor="middle" fill="#1d2733">o correo)</text>
+<rect x="283.0" y="237.0" width="128" height="76" rx="9" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="1.6"/>
+<text x="347.0" y="271.0" text-anchor="middle" fill="#1d2733">Leer comprobante:</text>
+<text x="347.0" y="287.0" text-anchor="middle" fill="#1d2733">texto del PDF o IA</text>
+<rect x="441.0" y="237.0" width="128" height="76" rx="9" fill="#e6f4ea" stroke="#1e6b3a" stroke-width="1.6"/>
+<text x="505.0" y="263.0" text-anchor="middle" fill="#1d2733">Validar topes,</text>
+<text x="505.0" y="279.0" text-anchor="middle" fill="#1d2733">plazo, duplicados y</text>
+<text x="505.0" y="295.0" text-anchor="middle" fill="#1d2733">requisitos</text>
+<path d="M663.0,250.0L688.0,275.0L663.0,300.0L638.0,275.0z" fill="#fff8e1" stroke="#8a6100" stroke-width="1.6"/><path d="M656.0,268.0l14,14m0,-14l-14,14" stroke="#8a6100" stroke-width="2.4"/>
+<text x="651.0" y="312.0" text-anchor="end" font-size="12">¿Falta algo?</text>
+<rect x="599.0" y="87.0" width="128" height="76" rx="9" fill="#eaf2fb" stroke="#1f4e79" stroke-width="1.6"/>
+<text x="663.0" y="121.0" text-anchor="middle" fill="#1d2733">Completar lo</text>
+<text x="663.0" y="137.0" text-anchor="middle" fill="#1d2733">observado</text>
+<rect x="599.0" y="537.0" width="128" height="76" rx="9" fill="#eaf2fb" stroke="#1f4e79" stroke-width="1.6"/>
+<text x="663.0" y="571.0" text-anchor="middle" fill="#1d2733">Resolver casos</text>
+<text x="663.0" y="587.0" text-anchor="middle" fill="#1d2733">dudosos</text>
+<path d="M821.0,250.0L846.0,275.0L821.0,300.0L796.0,275.0z" fill="#fff8e1" stroke="#8a6100" stroke-width="1.6"/><path d="M814.0,268.0l14,14m0,-14l-14,14" stroke="#8a6100" stroke-width="2.4"/>
+<text x="809.0" y="312.0" text-anchor="end" font-size="12">¿Cumple?</text>
+<circle cx="821.0" cy="125.0" r="17" fill="#fff" stroke="#a32020" stroke-width="4"/>
+<text x="821.0" y="81.0" text-anchor="middle" fill="#1d2733">Rechazada, con</text>
+<text x="821.0" y="97.0" text-anchor="middle" fill="#1d2733">motivo</text>
+<rect x="915.0" y="237.0" width="128" height="76" rx="9" fill="#e6f4ea" stroke="#1e6b3a" stroke-width="1.6"/>
+<text x="979.0" y="271.0" text-anchor="middle" fill="#1d2733">Asignar aprobador y</text>
+<text x="979.0" y="287.0" text-anchor="middle" fill="#1d2733">avisar</text>
+<rect x="915.0" y="387.0" width="128" height="76" rx="9" fill="#eaf2fb" stroke="#1f4e79" stroke-width="1.6"/>
+<text x="979.0" y="429.0" text-anchor="middle" fill="#1d2733">Aprobar o rechazar</text>
+<circle cx="1025.0" cy="387.0" r="16" fill="#fff" stroke="#8a6100"/><circle cx="1025.0" cy="387.0" r="12" fill="none" stroke="#8a6100"/><path d="M1025.0,379.0v8h6" fill="none" stroke="#8a6100" stroke-width="1.6"/>
+<rect x="1073.0" y="237.0" width="128" height="76" rx="9" fill="#e6f4ea" stroke="#1e6b3a" stroke-width="1.6"/>
+<text x="1137.0" y="271.0" text-anchor="middle" fill="#1d2733">Escalar a suplente</text>
+<text x="1137.0" y="287.0" text-anchor="middle" fill="#1d2733">o superior</text>
+<path d="M1137.0,400.0L1162.0,425.0L1137.0,450.0L1112.0,425.0z" fill="#fff8e1" stroke="#8a6100" stroke-width="1.6"/><path d="M1130.0,418.0l14,14m0,-14l-14,14" stroke="#8a6100" stroke-width="2.4"/>
+<text x="1125.0" y="462.0" text-anchor="end" font-size="12">¿Aprueba?</text>
+<circle cx="1137.0" cy="575.0" r="17" fill="#fff" stroke="#a32020" stroke-width="4"/>
+<text x="1137.0" y="609.0" text-anchor="middle" fill="#1d2733">Rechazada, con</text>
+<text x="1137.0" y="625.0" text-anchor="middle" fill="#1d2733">motivo</text>
+<path d="M1295.0,400.0L1320.0,425.0L1295.0,450.0L1270.0,425.0z" fill="#fff8e1" stroke="#8a6100" stroke-width="1.6"/><path d="M1288.0,418.0l14,14m0,-14l-14,14" stroke="#8a6100" stroke-width="2.4"/>
+<text x="1283.0" y="462.0" text-anchor="end" font-size="12">¿Más de Gs. 1,5</text>
+<text x="1283.0" y="477.0" text-anchor="end" font-size="12">M?</text>
+<rect x="1389.0" y="387.0" width="128" height="76" rx="9" fill="#eaf2fb" stroke="#1f4e79" stroke-width="1.6"/>
+<text x="1453.0" y="421.0" text-anchor="middle" fill="#1d2733">Segunda firma:</text>
+<text x="1453.0" y="437.0" text-anchor="middle" fill="#1d2733">Finanzas</text>
+<rect x="1547.0" y="537.0" width="128" height="76" rx="9" fill="#eaf2fb" stroke="#1f4e79" stroke-width="1.6"/>
+<text x="1611.0" y="571.0" text-anchor="middle" fill="#1d2733">Generar y controlar</text>
+<text x="1611.0" y="587.0" text-anchor="middle" fill="#1d2733">el lote</text>
+<rect x="1547.0" y="687.0" width="128" height="76" rx="9" fill="#e6f4ea" stroke="#1e6b3a" stroke-width="1.6"/>
+<text x="1611.0" y="721.0" text-anchor="middle" fill="#1d2733">Cargar archivo y</text>
+<text x="1611.0" y="737.0" text-anchor="middle" fill="#1d2733">pagar</text>
+<circle cx="1769.0" cy="125.0" r="17" fill="#fff" stroke="#a32020" stroke-width="4"/>
+<text x="1769.0" y="97.0" text-anchor="middle" fill="#1d2733">Aviso de pago</text>
+<rect x="30" y="818" width="16" height="16" rx="3" fill="#eaf2fb" stroke="#44505c"/><text x="52" y="831">Persona</text>
+<rect x="131.8" y="818" width="16" height="16" rx="3" fill="#e6f4ea" stroke="#44505c"/><text x="153.8" y="831">Automática</text>
+<rect x="255.8" y="818" width="16" height="16" rx="3" fill="#f1e9fb" stroke="#44505c"/><text x="277.8" y="831">Con IA, solo para leer imágenes</text>
+</svg>

@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block b %}<h1>Elegí con quién entrar</h1><form class="c" method="post" style="max-width:520px"><input type="hidden" name="csrf" value="{{csrf}}">
+<p>Modo demostración. En producción se entra con la cuenta de Microsoft 365.</p><label for="u">Persona</label><select id="u" name="usuario">{% for p in personas %}<option value="{{p.id}}">{{p.nombre}} – {{p.cargo}}</option>{% endfor %}</select><button>Entrar</button></form>{% endblock %}

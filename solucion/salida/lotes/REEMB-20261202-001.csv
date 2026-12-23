@@ -1,0 +1,17 @@
+﻿Lote;ID_Solicitud;Cod_Empleado;Beneficiario;Categoria;Fecha_Gasto;Timbrado;Nro_Comprobante;RUC_Proveedor;Proveedor;Moneda;Importe;Concepto;Aprobado_Por;Fecha_Aprobacion
+REEMB-20261202-001;SOL-00001;E009;Jorge Acosta;Movilidad;2026-11-03;;TICKET;;Taxi Express Central;PYG;85000;Reembolso taxi;Sofía Ramírez;2026-11-04
+REEMB-20261202-001;SOL-00002;E012;Fernando López;Representación;2026-11-04;16101730;001-003-0001021;80099110-2;Parrilla Don Ramón S.R.L.;PYG;450000;Reembolso almuerzo cliente;Diego Fernández;2026-11-05
+REEMB-20261202-001;SOL-00004;E016;Martín Aquino;Combustible;2026-11-05;16100452;001-001-0099310;80099102-1;Estación de Servicio Ruta Sur S.A.;PYG;380000;combustible;Luis Cáceres;2026-11-06
+REEMB-20261202-001;SOL-00005;E010;Natalia Romero;Materiales de oficina;2026-11-06;16100613;002-001-0045877;80099103-0;Librería y Papelería Mburucuyá;PYG;300000;Reembolso materiales;Sofía Ramírez;2026-11-07
+REEMB-20261202-001;SOL-00008;E015;Valeria Cabrera;Alimentación;2026-11-08;16100935;001-002-0020114;80099105-6;Café del Centro S.R.L.;PYG;110000;Reembolso almuerzo;Diego Fernández;2026-11-10
+REEMB-20261202-001;SOL-00011;E011;Lucía Martínez;Alimentación;2026-11-11;16100935;001-002-0020390;80099105-6;Café del Centro S.R.L.;PYG;98000;almuerzo jornada;Sofía Ramírez;2026-11-14
+REEMB-20261202-001;SOL-00012;E017;Pablo Rojas;Movilidad;2026-11-11;16101891;001-001-0055101;80099111-0;Taxi Express Central;PYG;45000;Taxis semana;Luis Cáceres;2026-11-14
+REEMB-20261202-001;SOL-00013;E017;Pablo Rojas;Movilidad;2026-11-12;16101891;001-001-0055188;80099111-0;Taxi Express Central;PYG;52000;Taxis semana;Luis Cáceres;2026-11-14
+REEMB-20261202-001;SOL-00014;E017;Pablo Rojas;Movilidad;2026-11-13;16101891;001-001-0055240;80099111-0;Taxi Express Central;PYG;38000;Taxis semana;Luis Cáceres;2026-11-14
+REEMB-20261202-001;SOL-00016;E020;Daniela Insfrán;Movilidad;2026-11-14;;TICKET;;Movilya;PYG;60000;Movilidad;Patricia Ortiz;2026-11-16
+REEMB-20261202-001;SOL-00017;E013;Gabriela Núñez;Combustible;2026-11-15;16100452;001-001-0099702;80099102-1;Estación de Servicio Ruta Sur S.A.;PYG;130000;Combustible;Diego Fernández;2026-11-17
+REEMB-20261202-001;SOL-00018;E009;Jorge Acosta;Alimentación;2026-11-16;16100231;001-001-0008830;80099101-3;Bistró Los Lapachos S.R.L.;PYG;120000;Almuerzo;Sofía Ramírez;2026-11-18
+REEMB-20261202-001;SOL-00021;E004;Diego Fernández;Representación;2026-11-18;16101730;001-003-0001290;80099110-2;Parrilla Don Ramón S.R.L.;PYG;500000;Cena clientes;Carolina Benítez;2026-11-20
+REEMB-20261202-001;SOL-00022;E012;Fernando López;Movilidad;2026-11-19;;TICKET;;Recibo de viaje – App;PYG;70000;movilidad;Diego Fernández;2026-11-21
+REEMB-20261202-001;SOL-00027;E019;Óscar Báez;Combustible;2026-11-24;16100452;001-001-0100015;80099102-1;Estación de Servicio Ruta Sur S.A.;PYG;350000;Combustible viaje Asunción;Patricia Ortiz;2026-11-26
+REEMB-20261202-001;SOL-00031;E012;Fernando López;Movilidad;2026-11-26;;TICKET;;Recibo de viaje – App;PYG;130000;Bolt cliente Luque;Diego Fernández;2026-11-27

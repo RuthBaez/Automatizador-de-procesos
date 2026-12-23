@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block t %}Nueva solicitud{% endblock %}{% block b %}<h1>Nueva solicitud</h1><form class="c" method="post" enctype="multipart/form-data" style="max-width:640px"><input type="hidden" name="csrf" value="{{csrf}}">
+<label for="c">Comprobante (PDF o foto)</label><input id="c" type="file" name="comprobante" accept=".pdf,.png,.jpg,.jpeg" required><div class="s">Leemos la fecha, el monto y el número por vos. Subí un comprobante por solicitud.</div>
+<label for="m">¿Para qué fue el gasto?</label><input id="m" name="motivo" required maxlength="200">
+<label for="g">Categoría</label><select id="g" name="categoria"><option value="">Que la detecte el sistema</option>{% for c,p in politica.items() %}<option value="{{c}}">{{c}} – hasta {{gs(p.tope)}}</option>{% endfor %}</select>
+<label for="o">Monto solicitado (opcional)</label><input id="o" name="monto" inputmode="numeric" placeholder="85.000">
+<label for="p">Aprobación previa (solo Pasajes y Capacitación)</label><input id="p" type="file" name="aprobacion_previa" accept=".pdf,.png,.jpg,.jpeg">
+<label for="j">Justificación (si es hotel en tu ciudad)</label><input id="j" name="justificacion"><button>Enviar</button></form>{% endblock %}

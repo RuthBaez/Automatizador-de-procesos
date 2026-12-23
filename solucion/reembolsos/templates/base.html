@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block t %}Reembolsos{% endblock %}</title><style>
+:root{--tinta:#1d2733;--suave:#5b6774;--linea:#dde2e7;--fondo:#f5f6f8;--azul:#1f4e79;--verde:#1e6b3a;--rojo:#a32020;--ambar:#7a5200}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:var(--tinta);background:var(--fondo)}
+header{background:var(--azul);color:#fff}header div,main{max-width:1120px;margin:auto;padding:14px 20px}
+header div{display:flex;gap:20px;align-items:center;flex-wrap:wrap}header a{color:#fff;text-decoration:none}header a:hover{text-decoration:underline}
+header .q{margin-left:auto;font-size:14px}h1{font-size:25px;margin:14px 0}h2{font-size:18px;margin:0 0 10px}
+.c{background:#fff;border:1px solid var(--linea);border-radius:8px;padding:18px;margin-bottom:18px}.x{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}th{text-align:left;color:var(--suave);font-weight:600}th,td{padding:9px 10px;border-bottom:1px solid var(--linea);vertical-align:top}
+.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.s{color:var(--suave);font-size:14px}
+.e{font-weight:600;white-space:nowrap}.APROBADA,.EN_LOTE_ERP,.PAGADA,.ok{color:var(--verde)}.RECHAZADA,.error{color:var(--rojo)}.OBSERVADA,.EN_REVISION{color:var(--ambar)}.PENDIENTE_APROBACION{color:var(--azul)}
+label{display:block;font-weight:600;margin:12px 0 4px}input,select,textarea{font:inherit;width:100%;padding:9px;border:1px solid #aab3bd;border-radius:6px;background:#fff}
+button,.b{font:inherit;font-weight:600;background:var(--azul);color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block;margin:10px 8px 0 0}
+.b2{background:#fff;color:var(--azul);border:1px solid var(--azul)}.b3{background:var(--rojo)}:focus-visible{outline:3px solid #f0a500;outline-offset:2px}
+.d{display:grid;grid-template-columns:1fr 1fr;gap:18px}.d>*{min-width:0}@media(max-width:800px){.d{grid-template-columns:1fr}}
+.k{display:flex;flex-wrap:wrap;gap:14px 40px}.k b{display:block;font-size:24px}.k span{color:var(--suave);font-size:14px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}dt{color:var(--suave)}dd{margin:0}ul{margin:0;padding-left:20px}li{margin:4px 0}
+.f{background:#fff;border:1px solid;border-radius:8px;padding:12px 16px;margin:14px 0;font-weight:600}iframe,.img{width:100%;border:1px solid var(--linea);border-radius:6px}iframe{height:430px}
+</style></head><body><header><div><strong>Reembolsos</strong>{% if yo %}<a href="{{url_for('inicio')}}">Mis solicitudes</a><a href="{{url_for('nueva')}}">Nueva</a>
+<a href="{{url_for('aprobar')}}">Para aprobar{% if pend %} ({{pend}}){% endif %}</a>{% if auditor %}<a href="{{url_for('panel')}}">Panel</a>{% endif %}
+<span class="q">{{yo.nombre}} · {{yo.cargo}}{% if modo=='demo' %} · <a href="{{url_for('ingreso')}}"><u>cambiar usuario</u></a>{% endif %}</span>{% endif %}</div></header>
+<main>{% for c,t in get_flashed_messages(with_categories=true) %}<div class="f {{c}}" role="status">{{t}}</div>{% endfor %}{% block b %}{% endblock %}</main></body></html>

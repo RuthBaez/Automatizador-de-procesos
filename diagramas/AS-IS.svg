@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1552 700" width="1552" height="700" font-family="Segoe UI,Arial" font-size="13">
+<defs><marker id="f" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#44505c"/></marker></defs>
+<rect width="1552" height="700" fill="#fff"/><text x="20" y="30" font-size="19" font-weight="600" fill="#1d2733">Proceso actual (AS-IS)</text>
+<rect x="20" y="50" width="1512" height="150" fill="#fff" stroke="#9aa5b1"/><rect x="20" y="50" width="40" height="150" fill="#e3eaf1" stroke="#9aa5b1"/><text transform="translate(45,125.0) rotate(-90)" text-anchor="middle" font-weight="600">Colaborador</text>
+<rect x="20" y="200" width="1512" height="150" fill="#f7f9fb" stroke="#9aa5b1"/><rect x="20" y="200" width="40" height="150" fill="#e3eaf1" stroke="#9aa5b1"/><text transform="translate(45,275.0) rotate(-90)" text-anchor="middle" font-weight="600">Analista</text>
+<rect x="20" y="350" width="1512" height="150" fill="#fff" stroke="#9aa5b1"/><rect x="20" y="350" width="40" height="150" fill="#e3eaf1" stroke="#9aa5b1"/><text transform="translate(45,425.0) rotate(-90)" text-anchor="middle" font-weight="600">Jefe</text>
+<rect x="20" y="500" width="1512" height="150" fill="#f7f9fb" stroke="#9aa5b1"/><rect x="20" y="500" width="40" height="150" fill="#e3eaf1" stroke="#9aa5b1"/><text transform="translate(45,575.0) rotate(-90)" text-anchor="middle" font-weight="600">ERP</text>
+<polyline points="207,125 283,125" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="347,163 347,237" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="411,275 441,275" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="569,275 599,275" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="663,313 663,387" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="727,425 796,425" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="846,425 961,425" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="851.0" y="419.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">No</text>
+<polyline points="821,400 821,275 915,275" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="827.0" y="392.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">Sí</text>
+<polyline points="1043,275 1112,275" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="1137,250 1137,143" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="1143.0" y="242.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">No</text>
+<polyline points="1162,275 1231,275" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="1167.0" y="269.0" text-anchor="start" fill="#1f4e79" font-weight="600" font-size="12">Sí</text>
+<polyline points="1295,313 1295,537" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<polyline points="1359,575 1435,575" fill="none" stroke="#44505c" stroke-width="1.5" marker-end="url(#f)"/>
+<circle cx="189.0" cy="125.0" r="17" fill="#fff" stroke="#1e6b3a" stroke-width="1.8"/>
+<text x="189.0" y="159.0" text-anchor="middle" fill="#1d2733">Gasto realizado</text>
+<rect x="283.0" y="87.0" width="128" height="76" rx="9" fill="#fff" stroke="#44505c" stroke-width="1.6"/>
+<text x="347.0" y="121.0" text-anchor="middle" fill="#1d2733">Enviar correo con</text>
+<text x="347.0" y="137.0" text-anchor="middle" fill="#1d2733">Excel o PDF libre</text>
+<circle cx="287.0" cy="89.0" r="11" fill="#a32020"/><text x="287.0" y="93.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">1</text>
+<rect x="283.0" y="237.0" width="128" height="76" rx="9" fill="#fff" stroke="#44505c" stroke-width="1.6"/>
+<text x="347.0" y="271.0" text-anchor="middle" fill="#1d2733">Abrir correo y</text>
+<text x="347.0" y="287.0" text-anchor="middle" fill="#1d2733">adjuntos</text>
+<rect x="441.0" y="237.0" width="128" height="76" rx="9" fill="#fff" stroke="#44505c" stroke-width="1.6"/>
+<text x="505.0" y="271.0" text-anchor="middle" fill="#1d2733">Copiar datos al</text>
+<text x="505.0" y="287.0" text-anchor="middle" fill="#1d2733">Excel maestro</text>
+<circle cx="445.0" cy="239.0" r="11" fill="#a32020"/><text x="445.0" y="243.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">2</text>
+<rect x="599.0" y="237.0" width="128" height="76" rx="9" fill="#fff" stroke="#44505c" stroke-width="1.6"/>
+<text x="663.0" y="271.0" text-anchor="middle" fill="#1d2733">Reenviar al jefe</text>
+<text x="663.0" y="287.0" text-anchor="middle" fill="#1d2733">por correo</text>
+<circle cx="603.0" cy="239.0" r="11" fill="#a32020"/><text x="603.0" y="243.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">3</text>
+<rect x="599.0" y="387.0" width="128" height="76" rx="9" fill="#fff" stroke="#44505c" stroke-width="1.6"/>
+<text x="663.0" y="421.0" text-anchor="middle" fill="#1d2733">Revisar el correo y</text>
+<text x="663.0" y="437.0" text-anchor="middle" fill="#1d2733">responder</text>
+<circle cx="603.0" cy="389.0" r="11" fill="#a32020"/><text x="603.0" y="393.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">4</text>
+<path d="M821.0,400.0L846.0,425.0L821.0,450.0L796.0,425.0z" fill="#fff8e1" stroke="#8a6100" stroke-width="1.6"/><path d="M814.0,418.0l14,14m0,-14l-14,14" stroke="#8a6100" stroke-width="2.4"/>
+<text x="809.0" y="462.0" text-anchor="end" font-size="12">¿Aprueba?</text>
+<circle cx="979.0" cy="425.0" r="17" fill="#fff" stroke="#a32020" stroke-width="4"/>
+<text x="979.0" y="459.0" text-anchor="middle" fill="#1d2733">Rechazada</text>
+<rect x="915.0" y="237.0" width="128" height="76" rx="9" fill="#fff" stroke="#44505c" stroke-width="1.6"/>
+<text x="979.0" y="263.0" text-anchor="middle" fill="#1d2733">Verificar</text>
+<text x="979.0" y="279.0" text-anchor="middle" fill="#1d2733">comprobante contra</text>
+<text x="979.0" y="295.0" text-anchor="middle" fill="#1d2733">la política</text>
+<circle cx="919.0" cy="239.0" r="11" fill="#a32020"/><text x="919.0" y="243.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">5</text>
+<path d="M1137.0,250.0L1162.0,275.0L1137.0,300.0L1112.0,275.0z" fill="#fff8e1" stroke="#8a6100" stroke-width="1.6"/><path d="M1130.0,268.0l14,14m0,-14l-14,14" stroke="#8a6100" stroke-width="2.4"/>
+<text x="1125.0" y="312.0" text-anchor="end" font-size="12">¿Cumple?</text>
+<circle cx="1137.0" cy="125.0" r="17" fill="#fff" stroke="#a32020" stroke-width="4"/>
+<text x="1137.0" y="97.0" text-anchor="middle" fill="#1d2733">Devuelta por correo</text>
+<rect x="1231.0" y="237.0" width="128" height="76" rx="9" fill="#fff" stroke="#44505c" stroke-width="1.6"/>
+<text x="1295.0" y="271.0" text-anchor="middle" fill="#1d2733">Cargar el reembolso</text>
+<text x="1295.0" y="287.0" text-anchor="middle" fill="#1d2733">en el ERP</text>
+<circle cx="1235.0" cy="239.0" r="11" fill="#a32020"/><text x="1235.0" y="243.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">6</text>
+<rect x="1231.0" y="537.0" width="128" height="76" rx="9" fill="#e6f4ea" stroke="#1e6b3a" stroke-width="1.6"/>
+<text x="1295.0" y="579.0" text-anchor="middle" fill="#1d2733">Procesar el pago</text>
+<circle cx="1453.0" cy="575.0" r="17" fill="#fff" stroke="#a32020" stroke-width="4"/>
+<text x="1453.0" y="609.0" text-anchor="middle" fill="#1d2733">Pagado, sin aviso</text>
+<rect x="30" y="668" width="16" height="16" rx="3" fill="#fff" stroke="#44505c"/><text x="52" y="681">Tarea manual</text>
+<rect x="168.8" y="668" width="16" height="16" rx="3" fill="#e6f4ea" stroke="#44505c"/><text x="190.8" y="681">Automática</text>
+<rect x="292.8" y="668" width="16" height="16" rx="3" fill="#a32020" stroke="#44505c"/><text x="314.8" y="681">Punto de falla (ver tabla)</text>
+</svg>
