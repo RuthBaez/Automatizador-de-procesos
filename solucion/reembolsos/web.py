@@ -1,5 +1,6 @@
 """Portal: el colaborador carga y consulta, el jefe aprueba, Administración ve excepciones y genera lotes."""
 import hmac
+import io
 import os
 import secrets
 import uuid
@@ -7,7 +8,7 @@ from datetime import datetime
 
 from flask import Flask, abort, flash, g, redirect, render_template, request, send_file, session, url_for
 
-from . import db, erp, maestros, reporte
+from . import db, erp, maestros, pruebas, reporte
 from .motor import NOMBRE_ESTADO, ErrorNegocio, Motor
 from .reglas import dt, gs
 
@@ -215,6 +216,25 @@ def crear_app(ruta_db=None, ruta_adjuntos=None):
         if ext not in ("csv", "xlsx") or not g.motor.con.execute("SELECT 1 FROM lotes WHERE id=?", (id_,)).fetchone():
             abort(404)
         return send_file(maestros.SALIDA / "lotes" / f"{id_}.{ext}", as_attachment=True)
+
+    @app.get("/pruebas")
+    def ver_pruebas():
+        if modo != "demo":
+            abort(404)
+        return render_template("pruebas.html", casos=pruebas.CASOS)
+
+    @app.get("/pruebas/<caso>.pdf")
+    def bajar_prueba(caso):
+        if modo != "demo":
+            abort(404)
+        if caso == "aprobacion-previa":
+            return send_file(maestros.RAIZ / "datos" / "demo" / "Aprobacion_previa_diplomado.pdf", as_attachment=True,
+                             download_name="aprobacion_previa.pdf")
+        if caso not in pruebas.CASOS:
+            abort(404)
+        contenido = pruebas.factura(caso, m.cfg["ruc_empresa"])
+        return send_file(io.BytesIO(contenido), mimetype="application/pdf", as_attachment=True,
+                         download_name=f"{caso}.pdf")
 
     @app.get("/salud")
     def salud():

@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block t %}Comprobantes de prueba{% endblock %}{% block b %}<h1>Comprobantes de prueba</h1>
+<div class="c"><p>Facturas ficticias con fecha reciente. Descargá una y subila en <a href="{{url_for('nueva')}}">Nueva</a>. Cada descarga tiene un número distinto.</p>
+<div class="x"><table><tr><th>Archivo</th><th>Categoría</th><th>Qué debería pasar</th></tr>
+{% for c,v in casos.items() %}<tr><td><a href="{{url_for('bajar_prueba',caso=c)}}">{{v[0]}}</a></td><td>{{v[2]}}</td><td>{{v[1]}}</td></tr>{% endfor %}
+<tr><td><a href="{{url_for('bajar_prueba',caso='aprobacion-previa')}}">Aprobación previa</a></td><td>Capacitación</td><td>Se adjunta como aprobación previa del diplomado.</td></tr></table></div></div>{% endblock %}

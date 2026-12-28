@@ -1,5 +1,6 @@
 """Carga de configuración y datos maestros (jerarquía, política e histórico)."""
 import json
+import os
 import re
 from dataclasses import dataclass, field
 from datetime import datetime
@@ -10,7 +11,7 @@ import openpyxl
 RAIZ = Path(__file__).resolve().parent.parent
 EXCEL = RAIZ / "datos" / "Prueba_Automatizacion_Datos.xlsx"
 COMPROBANTES = RAIZ / "datos" / "Comprobantes"
-SALIDA = RAIZ / "salida"
+SALIDA = Path(os.getenv("SALIDA_DIR") or RAIZ / "salida")
 
 
 @dataclass

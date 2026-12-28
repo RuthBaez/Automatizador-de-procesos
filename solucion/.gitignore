@@ -4,3 +4,6 @@ __pycache__/
 .venv/
 salida/*.db*
 salida/adjuntos/
+.vercel
+.env*
+!.env.example

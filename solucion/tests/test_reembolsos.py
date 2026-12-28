@@ -7,7 +7,7 @@ from datetime import datetime, timedelta
 import pytest
 import requests
 
-from reembolsos import auditoria, correo, db, erp, extraccion, ia, maestros, reglas
+from reembolsos import auditoria, correo, db, erp, extraccion, ia, maestros, pruebas, reglas
 from reembolsos.motor import ErrorNegocio, Motor
 
 T0 = datetime(2026, 11, 10, 9, 0)
@@ -397,3 +397,15 @@ def test_portal_en_produccion_exige_identidad(tmp_path, monkeypatch):
     assert c.get("/").status_code == 403
     assert c.get("/", headers={"X-MS-CLIENT-PRINCIPAL-NAME": "jacosta@edusur-demo.com.py"}).status_code == 200
     assert c.get("/", headers={"X-MS-CLIENT-PRINCIPAL-NAME": "hsanabria@edusur-demo.com.py"}).status_code == 403
+
+
+# --- Comprobantes de prueba del portal ------------------------------------------------------------
+@pytest.mark.parametrize("caso,estado,monto", [
+    ("almuerzo", "PENDIENTE_APROBACION", 85000), ("sobre-tope", "PENDIENTE_APROBACION", 120000),
+    ("con-vino", "PENDIENTE_APROBACION", 70000), ("fuera-de-plazo", "RECHAZADA", 0),
+    ("otro-ruc", "OBSERVADA", 75000), ("diplomado", "OBSERVADA", 2000000)])
+def test_comprobante_de_prueba(motor, caso, estado, monto):
+    pdf = pruebas.factura(caso, motor.m.cfg["ruc_empresa"], hoy=T0)
+    motor.recibir_mensaje(msg(categoria=pruebas.CASOS[caso][2]) | {"adjuntos": [(f"{caso}.pdf", pdf)]})
+    s = db.solicitud(motor.con, 1)
+    assert (s["estado"], s["monto_reembolsable"]) == (estado, monto)

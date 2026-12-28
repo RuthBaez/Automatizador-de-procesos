@@ -3,6 +3,15 @@
 Recibe gastos por portal o correo, los lee, aplica la política, gestiona las aprobaciones y genera el archivo para el ERP.
 Todos los datos son ficticios.
 
+## Demo en línea
+
+<https://reembolsos-demo.vercel.app> · [Manual de usuario para las pruebas](documentos/6_Manual_de_Usuario.pdf)
+
+- Se entra eligiendo una persona, sin contraseña. El portal es público: no subas datos ni comprobantes reales.
+- Los datos no son permanentes: Vercel los borra al reciclar la instancia y se vuelven a cargar los de ejemplo.
+- El menú «Comprobantes de prueba» genera facturas ficticias con fecha reciente. Las de `datos/Comprobantes` ya superan
+  el plazo de 30 días.
+
 ## Instalación (Windows, Python 3.11 o superior)
 
 ```powershell
@@ -19,7 +28,7 @@ En Git Bash, activá el entorno con `source .venv/Scripts/activate`. El resto de
 ```powershell
 python -m reembolsos demo   # procesa los 32 correos y crea salida/ (reinicia la demo anterior)
 python -m reembolsos web    # portal en http://127.0.0.1:8050
-python -m pytest            # 72 pruebas
+python -m pytest            # 78 pruebas
 ```
 
 `demo` no necesita internet ni claves. Genera:
